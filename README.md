@@ -32,18 +32,18 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Palestine Monetary Authority — 8 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-27 by Palestine Monetary Authority — 8 rates. Updated 2026-12-27.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EGP | ILS | buy | 0.062 |
-| EGP | ILS | sell | 0.0621 |
-| EUR | ILS | buy | 3.5636 |
-| EUR | ILS | sell | 3.5674 |
-| JOD | ILS | buy | 4.7014 |
-| JOD | ILS | sell | 4.7196 |
-| USD | ILS | buy | 3.338 |
-| USD | ILS | sell | 3.3415 |
+| EGP | ILS | buy | 0.0603 |
+| EGP | ILS | sell | 0.0616 |
+| EUR | ILS | buy | 3.4755 |
+| EUR | ILS | sell | 3.5569 |
+| JOD | ILS | buy | 4.5752 |
+| JOD | ILS | sell | 4.6843 |
+| USD | ILS | buy | 3.2484 |
+| USD | ILS | sell | 3.3165 |
 
 </details>
 
